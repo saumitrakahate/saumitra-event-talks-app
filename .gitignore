@@ -1,0 +1,29 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Java
+*.class
+.gradle/
+build/
+
+# IDEs and other tools
+.idea/
+.vscode/
+*.swp
+*.bak
+*.swo
+.DS_Store
+Thumbs.db
+
+# Gemini-specific ignores
+.gemini/
